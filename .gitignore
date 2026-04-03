@@ -1,0 +1,15 @@
+```
+# Database credentials - never commit this
+db.properties
+
+# Compiled Java classes
+Phase4/out/
+
+# MySQL connector jar
+Phase4/lib/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+```
